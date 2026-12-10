@@ -4,7 +4,7 @@
     {
       "id": "bluetown-setup-1.21.11",
       "name": "파랑촌",
-      "description": "파랑촌 서버 (Minecraft 1.21.11 · Fabric 0.19.5)",
+      "description": "오늘도 행복하자!",
       "icon": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/bluetown.png",
       "version": "1.0.0",
       "address": "localhost:25565",
