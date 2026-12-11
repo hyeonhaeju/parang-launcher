@@ -4,9 +4,9 @@
     {
       "id": "bluetown-setup-1.21.11",
       "name": "파랑촌",
-      "description": "오늘도 행복하자!",
+      "description": "",
       "icon": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/bluetown.png",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "address": "localhost:25565",
       "minecraftVersion": "1.21.11",
       "mainServer": true,
@@ -121,6 +121,16 @@
           }
         },
         {
+          "id": "net.blay09.mods:balm:21.11.9.1@jar",
+          "name": "Balm",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 873058,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/fabricmods/required/balm-fabric-1.21.11-21.11.9.1.jar",
+            "MD5": "75cfdea5994537072cf945c4ee053e48"
+          }
+        },
+        {
           "id": "net.teujaem.nrDonation:bluetown-donation:2.0.0-fabric@jar",
           "name": "BlueTown-Donation",
           "type": "FabricMod",
@@ -171,13 +181,13 @@
           }
         },
         {
-          "id": "com.dreamdisplays.platform.server:dreamdisplays:1.9.6@jar",
-          "name": "Dream Displays",
+          "id": "net.blay09.mods:defaultoptions:21.11.1@jar",
+          "name": "Default Options",
           "type": "FabricMod",
           "artifact": {
-            "size": 26477712,
-            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/fabricmods/required/dreamdisplays-fabric-1.21.11-1.9.6.jar",
-            "MD5": "662871271d9c38c55fb621511f9c68df"
+            "size": 98715,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/fabricmods/required/defaultoptions-fabric-1.21.11-21.11.1.jar",
+            "MD5": "2341e7d7e4caf707469a500385b5a344"
           }
         },
         {
@@ -458,6 +468,678 @@
             "size": 873443,
             "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/fabricmods/required/zoomify-2.15.2+1.21.11.jar",
             "MD5": "60bb5705290ef18a774e75fcf2fadbfc"
+          }
+        },
+        {
+          "id": "badoptimizations.txt",
+          "name": "badoptimizations.txt",
+          "type": "File",
+          "artifact": {
+            "size": 3458,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/badoptimizations.txt",
+            "path": "config/badoptimizations.txt"
+          }
+        },
+        {
+          "id": "BlueTownDonationConfig.yml",
+          "name": "BlueTownDonationConfig.yml",
+          "type": "File",
+          "artifact": {
+            "size": 369,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/BlueTownDonationConfig.yml",
+            "MD5": "384bde41e93234055b2d11e6303b8e6b",
+            "path": "config/BlueTownDonationConfig.yml"
+          }
+        },
+        {
+          "id": "c2me.toml",
+          "name": "c2me.toml",
+          "type": "File",
+          "artifact": {
+            "size": 9570,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/c2me.toml",
+            "path": "config/c2me.toml"
+          }
+        },
+        {
+          "id": "continuity.json",
+          "name": "continuity.json",
+          "type": "File",
+          "artifact": {
+            "size": 92,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/continuity.json",
+            "path": "config/continuity.json"
+          }
+        },
+        {
+          "id": "keybindings.txt",
+          "name": "keybindings.txt",
+          "type": "File",
+          "artifact": {
+            "size": 5025,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/defaultoptions/keybindings.txt",
+            "path": "config/defaultoptions/keybindings.txt"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 2991,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/defaultoptions/options.txt",
+            "path": "config/defaultoptions/options.txt"
+          }
+        },
+        {
+          "id": "servers.dat",
+          "name": "servers.dat",
+          "type": "File",
+          "artifact": {
+            "size": 82,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/defaultoptions/servers.dat",
+            "path": "config/defaultoptions/servers.dat"
+          }
+        },
+        {
+          "id": "defaultoptions-common.toml",
+          "name": "defaultoptions-common.toml",
+          "type": "File",
+          "artifact": {
+            "size": 333,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/defaultoptions-common.toml",
+            "path": "config/defaultoptions-common.toml"
+          }
+        },
+        {
+          "id": "entityculling.json",
+          "name": "entityculling.json",
+          "type": "File",
+          "artifact": {
+            "size": 2228,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/entityculling.json",
+            "path": "config/entityculling.json"
+          }
+        },
+        {
+          "id": "entity_model_features.json",
+          "name": "entity_model_features.json",
+          "type": "File",
+          "artifact": {
+            "size": 1245,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/entity_model_features.json",
+            "path": "config/entity_model_features.json"
+          }
+        },
+        {
+          "id": "entity_texture_features.json",
+          "name": "entity_texture_features.json",
+          "type": "File",
+          "artifact": {
+            "size": 1452,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/entity_texture_features.json",
+            "path": "config/entity_texture_features.json"
+          }
+        },
+        {
+          "id": "indigo-renderer.properties",
+          "name": "indigo-renderer.properties",
+          "type": "File",
+          "artifact": {
+            "size": 260,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/fabric/indigo-renderer.properties",
+            "path": "config/fabric/indigo-renderer.properties"
+          }
+        },
+        {
+          "id": "ferritecore.mixin.properties",
+          "name": "ferritecore.mixin.properties",
+          "type": "File",
+          "artifact": {
+            "size": 1525,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/ferritecore.mixin.properties",
+            "path": "config/ferritecore.mixin.properties"
+          }
+        },
+        {
+          "id": "forgeconfigapiport.toml",
+          "name": "forgeconfigapiport.toml",
+          "type": "File",
+          "artifact": {
+            "size": 523,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/forgeconfigapiport.toml",
+            "path": "config/forgeconfigapiport.toml"
+          }
+        },
+        {
+          "id": "immediatelyfast.json",
+          "name": "immediatelyfast.json",
+          "type": "File",
+          "artifact": {
+            "size": 929,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/immediatelyfast.json",
+            "path": "config/immediatelyfast.json"
+          }
+        },
+        {
+          "id": "iris-excluded.json",
+          "name": "iris-excluded.json",
+          "type": "File",
+          "artifact": {
+            "size": 31,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/iris-excluded.json",
+            "path": "config/iris-excluded.json"
+          }
+        },
+        {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 322,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/iris.properties",
+            "path": "config/iris.properties"
+          }
+        },
+        {
+          "id": "modernfix-mixins.properties",
+          "name": "modernfix-mixins.properties",
+          "type": "File",
+          "artifact": {
+            "size": 3805,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/modernfix-mixins.properties",
+            "path": "config/modernfix-mixins.properties"
+          }
+        },
+        {
+          "id": "bootstrap.properties",
+          "name": "bootstrap.properties",
+          "type": "File",
+          "artifact": {
+            "size": 0,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/ModernUI/bootstrap.properties",
+            "path": "config/ModernUI/bootstrap.properties"
+          }
+        },
+        {
+          "id": "client.toml",
+          "name": "client.toml",
+          "type": "File",
+          "artifact": {
+            "size": 9080,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/ModernUI/client.toml",
+            "path": "config/ModernUI/client.toml"
+          }
+        },
+        {
+          "id": "common.toml",
+          "name": "common.toml",
+          "type": "File",
+          "artifact": {
+            "size": 159,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/ModernUI/common.toml",
+            "path": "config/ModernUI/common.toml"
+          }
+        },
+        {
+          "id": "text.toml",
+          "name": "text.toml",
+          "type": "File",
+          "artifact": {
+            "size": 6171,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/ModernUI/text.toml",
+            "path": "config/ModernUI/text.toml"
+          }
+        },
+        {
+          "id": "modmenu.json",
+          "name": "modmenu.json",
+          "type": "File",
+          "artifact": {
+            "size": 840,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/modmenu.json",
+            "path": "config/modmenu.json"
+          }
+        },
+        {
+          "id": "moreculling.toml",
+          "name": "moreculling.toml",
+          "type": "File",
+          "artifact": {
+            "size": 540,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/moreculling.toml",
+            "path": "config/moreculling.toml"
+          }
+        },
+        {
+          "id": "questcraft.properties",
+          "name": "questcraft.properties",
+          "type": "File",
+          "artifact": {
+            "size": 93,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/questcraft.properties",
+            "path": "config/questcraft.properties"
+          }
+        },
+        {
+          "id": "skinlayers.json",
+          "name": "skinlayers.json",
+          "type": "File",
+          "artifact": {
+            "size": 497,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/skinlayers.json",
+            "path": "config/skinlayers.json"
+          }
+        },
+        {
+          "id": "sodium-extra-options.json",
+          "name": "sodium-extra-options.json",
+          "type": "File",
+          "artifact": {
+            "size": 2626,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/sodium-extra-options.json",
+            "path": "config/sodium-extra-options.json"
+          }
+        },
+        {
+          "id": "sodium-extra.properties",
+          "name": "sodium-extra.properties",
+          "type": "File",
+          "artifact": {
+            "size": 360,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/sodium-extra.properties",
+            "path": "config/sodium-extra.properties"
+          }
+        },
+        {
+          "id": "sodium-mixins.properties",
+          "name": "sodium-mixins.properties",
+          "type": "File",
+          "artifact": {
+            "size": 258,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/sodium-mixins.properties",
+            "path": "config/sodium-mixins.properties"
+          }
+        },
+        {
+          "id": "sodium-options.json",
+          "name": "sodium-options.json",
+          "type": "File",
+          "artifact": {
+            "size": 775,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/sodium-options.json",
+            "path": "config/sodium-options.json"
+          }
+        },
+        {
+          "id": "transition.json",
+          "name": "transition.json",
+          "type": "File",
+          "artifact": {
+            "size": 97,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/transition.json",
+            "path": "config/transition.json"
+          }
+        },
+        {
+          "id": "trender.json",
+          "name": "trender.json",
+          "type": "File",
+          "artifact": {
+            "size": 47,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/trender.json",
+            "path": "config/trender.json"
+          }
+        },
+        {
+          "id": "category-volumes.properties",
+          "name": "category-volumes.properties",
+          "type": "File",
+          "artifact": {
+            "size": 46,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/voicechat/category-volumes.properties",
+            "path": "config/voicechat/category-volumes.properties"
+          }
+        },
+        {
+          "id": "translations.properties",
+          "name": "translations.properties",
+          "type": "File",
+          "artifact": {
+            "size": 1182,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/voicechat/translations.properties",
+            "path": "config/voicechat/translations.properties"
+          }
+        },
+        {
+          "id": "voicechat-client.properties",
+          "name": "voicechat-client.properties",
+          "type": "File",
+          "artifact": {
+            "size": 5063,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/voicechat/voicechat-client.properties",
+            "path": "config/voicechat/voicechat-client.properties"
+          }
+        },
+        {
+          "id": "client.cfg",
+          "name": "client.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 26,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/lib/client.cfg",
+            "path": "config/xaero/lib/client.cfg"
+          }
+        },
+        {
+          "id": "common.cfg",
+          "name": "common.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 236,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/lib/common.cfg",
+            "path": "config/xaero/lib/common.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 121,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/lib/profiles/default.cfg",
+            "path": "config/xaero/lib/profiles/default.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/lib/server_profiles/default.cfg",
+            "path": "config/xaero/lib/server_profiles/default.cfg"
+          }
+        },
+        {
+          "id": "client.cfg",
+          "name": "client.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 237,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/minimap/client.cfg",
+            "path": "config/xaero/minimap/client.cfg"
+          }
+        },
+        {
+          "id": "common.cfg",
+          "name": "common.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 147,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/minimap/common.cfg",
+            "path": "config/xaero/minimap/common.cfg"
+          }
+        },
+        {
+          "id": "default_radar_categories_client.json",
+          "name": "default_radar_categories_client.json",
+          "type": "File",
+          "artifact": {
+            "size": 5531,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/minimap/default_radar_categories_client.json",
+            "path": "config/xaero/minimap/default_radar_categories_client.json"
+          }
+        },
+        {
+          "id": "default_radar_categories_server.json",
+          "name": "default_radar_categories_server.json",
+          "type": "File",
+          "artifact": {
+            "size": 4597,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/minimap/default_radar_categories_server.json",
+            "path": "config/xaero/minimap/default_radar_categories_server.json"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 3921,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/minimap/profiles/default.cfg",
+            "path": "config/xaero/minimap/profiles/default.cfg"
+          }
+        },
+        {
+          "id": "default.cfg.json",
+          "name": "default.cfg.json",
+          "type": "File",
+          "artifact": {
+            "size": 5531,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json",
+            "path": "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+          }
+        },
+        {
+          "id": "default.cfg.txt",
+          "name": "default.cfg.txt",
+          "type": "File",
+          "artifact": {
+            "size": 684,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+            "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/minimap/server_profiles/default.cfg",
+            "path": "config/xaero/minimap/server_profiles/default.cfg"
+          }
+        },
+        {
+          "id": "client.cfg",
+          "name": "client.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 523,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/world-map/client.cfg",
+            "path": "config/xaero/world-map/client.cfg"
+          }
+        },
+        {
+          "id": "common.cfg",
+          "name": "common.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 141,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/world-map/common.cfg",
+            "path": "config/xaero/world-map/common.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 1620,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/world-map/profiles/default.cfg",
+            "path": "config/xaero/world-map/profiles/default.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaero/world-map/server_profiles/default.cfg",
+            "path": "config/xaero/world-map/server_profiles/default.cfg"
+          }
+        },
+        {
+          "id": "xaerohud.txt",
+          "name": "xaerohud.txt",
+          "type": "File",
+          "artifact": {
+            "size": 126,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/xaerohud.txt",
+            "path": "config/xaerohud.txt"
+          }
+        },
+        {
+          "id": "yacl.json5",
+          "name": "yacl.json5",
+          "type": "File",
+          "artifact": {
+            "size": 250,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/yacl.json5",
+            "path": "config/yacl.json5"
+          }
+        },
+        {
+          "id": "zoomify.json",
+          "name": "zoomify.json",
+          "type": "File",
+          "artifact": {
+            "size": 708,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/config/zoomify.json",
+            "path": "config/zoomify.json"
+          }
+        },
+        {
+          "id": "NanumSquareRoundB.ttf",
+          "name": "NanumSquareRoundB.ttf",
+          "type": "File",
+          "artifact": {
+            "size": 1030948,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/fonts/nanumsquareround/NanumSquareRoundB.ttf",
+            "MD5": "ecc61bfabe0637e8367a734e718a4f8e",
+            "path": "fonts/nanumsquareround/NanumSquareRoundB.ttf"
+          }
+        },
+        {
+          "id": "NanumSquareRoundEB.ttf",
+          "name": "NanumSquareRoundEB.ttf",
+          "type": "File",
+          "artifact": {
+            "size": 1029388,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/fonts/nanumsquareround/NanumSquareRoundEB.ttf",
+            "MD5": "00f73012c2e65950de3d7fa2be640c95",
+            "path": "fonts/nanumsquareround/NanumSquareRoundEB.ttf"
+          }
+        },
+        {
+          "id": "NanumSquareRoundL.ttf",
+          "name": "NanumSquareRoundL.ttf",
+          "type": "File",
+          "artifact": {
+            "size": 1015112,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/fonts/nanumsquareround/NanumSquareRoundL.ttf",
+            "MD5": "924b9ea5f0305f8dc6371fc4f12da37a",
+            "path": "fonts/nanumsquareround/NanumSquareRoundL.ttf"
+          }
+        },
+        {
+          "id": "NanumSquareRoundR.ttf",
+          "name": "NanumSquareRoundR.ttf",
+          "type": "File",
+          "artifact": {
+            "size": 1063276,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/fonts/nanumsquareround/NanumSquareRoundR.ttf",
+            "MD5": "4ba97a2a508f59611d45c41e7414ba66",
+            "path": "fonts/nanumsquareround/NanumSquareRoundR.ttf"
+          }
+        },
+        {
+          "id": "SEBANG Gothic Bold.ttf",
+          "name": "SEBANG Gothic Bold.ttf",
+          "type": "File",
+          "artifact": {
+            "size": 1983980,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/fonts/sebang/SEBANG%20Gothic%20Bold.ttf",
+            "MD5": "b7e0bbab20e3b6e578f96f227a43b7eb",
+            "path": "fonts/sebang/SEBANG Gothic Bold.ttf"
+          }
+        },
+        {
+          "id": "SEBANG Gothic OTF Bold.otf",
+          "name": "SEBANG Gothic OTF Bold.otf",
+          "type": "File",
+          "artifact": {
+            "size": 880492,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/fonts/sebang/SEBANG%20Gothic%20OTF%20Bold.otf",
+            "MD5": "956380cc18efb7260485591cf1dcf939",
+            "path": "fonts/sebang/SEBANG Gothic OTF Bold.otf"
+          }
+        },
+        {
+          "id": "SEBANG Gothic OTF.otf",
+          "name": "SEBANG Gothic OTF.otf",
+          "type": "File",
+          "artifact": {
+            "size": 883940,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/fonts/sebang/SEBANG%20Gothic%20OTF.otf",
+            "MD5": "7d742b3843d93c02b3a0cacf6781d6fb",
+            "path": "fonts/sebang/SEBANG Gothic OTF.otf"
+          }
+        },
+        {
+          "id": "SEBANG Gothic.ttf",
+          "name": "SEBANG Gothic.ttf",
+          "type": "File",
+          "artifact": {
+            "size": 2005828,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/fonts/sebang/SEBANG%20Gothic.ttf",
+            "MD5": "0de3abd0eef350ff25ebda2130ea337d",
+            "path": "fonts/sebang/SEBANG Gothic.ttf"
+          }
+        },
+        {
+          "id": "FA+Player-v1.1.zip",
+          "name": "FA+Player-v1.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 110203,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/resourcepacks/FA+Player-v1.1.zip",
+            "MD5": "8b7d38c1f46a1152e240cb91a95abf1a",
+            "path": "resourcepacks/FA+Player-v1.1.zip"
+          }
+        },
+        {
+          "id": "BSL_v10.1.9.zip",
+          "name": "BSL_v10.1.9.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1137645,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/shaderpacks/BSL_v10.1.9.zip",
+            "MD5": "8e010049b8833e8bc8f91c294e83b828",
+            "path": "shaderpacks/BSL_v10.1.9.zip"
+          }
+        },
+        {
+          "id": "ComplementaryUnbound_r5.4한글.zip",
+          "name": "ComplementaryUnbound_r5.4한글.zip",
+          "type": "File",
+          "artifact": {
+            "size": 455047,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/shaderpacks/ComplementaryUnbound_r5.4%ED%95%9C%EA%B8%80.zip",
+            "MD5": "267ae2ba18931308c5966d91dd171302",
+            "path": "shaderpacks/ComplementaryUnbound_r5.4한글.zip"
+          }
+        },
+        {
+          "id": "ComplementaryUnbound_r5.4한글.zip.txt",
+          "name": "ComplementaryUnbound_r5.4한글.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 1753,
+            "url": "https://raw.githubusercontent.com/hyeonhaeju/parang-launcher/main/site/servers/bluetown-setup-1.21.11/files/shaderpacks/ComplementaryUnbound_r5.4%ED%95%9C%EA%B8%80.zip.txt",
+            "path": "shaderpacks/ComplementaryUnbound_r5.4한글.zip.txt"
           }
         }
       ]

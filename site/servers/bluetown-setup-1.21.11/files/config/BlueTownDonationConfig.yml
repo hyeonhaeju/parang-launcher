@@ -1,0 +1,20 @@
+#
+# 실제 마인크래프트 서버가 아닌, 후원 연동을 위한 서버
+#
+Server:
+  ip: "127.0.0.1"
+  port: 8888
+
+#
+# 이벤트 화이트리스트 기능
+#
+SendEvent:
+  donation: true
+  chat: false
+
+#
+# F3 화면 후원연동 상태 문구
+#
+Message:
+  f3Linked: "&b[파랑촌] &f후원연동 연결됨"
+  f3Unlinked: "&b[파랑촌] &f후원연동 연결안됨"
